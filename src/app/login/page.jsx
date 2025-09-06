@@ -1,0 +1,73 @@
+import React from "react";
+import { RiLockPasswordFill } from "react-icons/ri";
+import { FaUser } from "react-icons/fa";
+import Link from "next/link";
+import Inscriptionstepper from "../Inscriptionstepper/page";
+
+function page() {
+  return (
+    <form className="bg-gray-100 grid grid-cols-1 justify-items-center w-full h-full  ">
+      <div className="flex flex-col justify-center items-center mt-6 ">
+        <img src="/logo1.png" className=" h-15 w-30  p-2" />
+        <h6 className="text-gray-700 text-sm">
+          Ministère de l'Enseignement Supérieur
+        </h6>
+        <h6 className="text-gray-700 text-sm">
+          et de la Recherche Scientifique
+        </h6>
+      </div>
+      <div className="flex flex-col my-6  bg-white w-120 p-10  rounded-2xl shadow-lg  ">
+        <h2 className="text-md text-gray-700 mb-5 flex flex-col items-center">
+          Connectez-vous pour démarrer votre session :
+        </h2>
+        <label className="mb-3 text-sm font-medium text-gray-700">
+          Nom d'utilisateur:
+        </label>
+        <div className="relative">
+          <FaUser className="absolute left-3 top-3 h-4 w-4 text-muted-foreground text-gray-600" />
+
+          <input
+            type="email"
+            placeholder="Entrez votre nom d'utilisateur"
+            className="placeholder-gray-400 placeholder-opacity-70  text-sm 
+          w-full mb-4 px-10 h-10 border border-gray-300  bg-gray-100 rounded-md focus:outline-none focus:ring-2 focus:ring-[#3d975d]"
+          />
+        </div>
+
+        <label className="mb-3 text-sm font-medium text-gray-700">
+          Mot de passe:
+        </label>
+        <div className="relative">
+          <RiLockPasswordFill className="absolute left-3 top-3 h-4 w-4 text-muted-foreground text-gray-600" />
+
+          <input
+            type="password"
+            placeholder="Entrez votre Mot de passe"
+            className="placeholder-gray-400 placeholder-opacity-70  text-sm placeholder-
+          w-full mb-4 px-10  p-3 h-10 border border-gray-300  bg-gray-100 rounded-md focus:outline-none focus:ring-2 focus:ring-[#3d975d]"
+          />
+        </div>
+        <button className=" w-full h-10 rounded-md  my-5 bg-gradient-to-r from-[#306843] to-[#5acf91] ">
+          Se connecter
+        </button>
+        <div className="grid grid-cols-1 place-items-center">
+          <Link href="/resetPassword" className="text-sm text-gray-700">
+            Mot de passe oublié ?
+          </Link>
+        </div>
+
+        <Link href="/resetPassword" className="text-sm text-gray-700 mt-7">
+          Vous n’avez pas de compte ?
+          <span className="text-[#306843] font-bold">Inscrivez-vous</span>
+        </Link>
+      </div>
+
+      <p className=" text-gray-700 text-sm">
+        © 2025 Ministère de l'Enseignement Supérieur et de la Recherche
+        Scientifique
+      </p>
+    </form>
+  );
+}
+
+export default page;
