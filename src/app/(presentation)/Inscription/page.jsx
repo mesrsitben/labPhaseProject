@@ -1,5 +1,5 @@
 "use client";
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { FaGraduationCap } from "react-icons/fa";
 import axios from "axios";
 import { GrFormPreviousLink } from "react-icons/gr";
@@ -28,6 +28,7 @@ function Page() {
     switch (step) {
       case 1:
         return <PersonalInfos submitIncrementStep={nextStep} step={step} />;
+
       case 2:
         return (
           <AcademicInfos
@@ -36,7 +37,12 @@ function Page() {
           />
         );
       case 3:
-        return <SelectCourseStep />;
+        return (
+          <SelectCourseStep
+            submitIncrementStep={nextStep}
+            decrementStep={prevStep}
+          />
+        );
       default:
         return null;
     }
@@ -44,7 +50,7 @@ function Page() {
 
   return (
     <div className="mt-40  bg-[#306843]/30 grid grid-cols-1 justify-items-center w-full h-full   ">
-      <div className="my-10 flex flex-col justify-center items-center  ">
+      <div className="my-7 flex flex-col justify-center items-center  ">
         <FaGraduationCap className="w-15 h-15 text-[#306843] " />
         <h6 className="text-[#306843] text-4xl font-bold mb-5">
           Inscription aux Études en Algérie
@@ -60,12 +66,13 @@ function Page() {
           nous vous conseillons de procéder à sa constitution en renseignant les
           formulaires suivants
         </p>
-      </div>
-      <div className=" w-3/5 mb-10  bg-[#fafbfb] flex flex-col items-center p-8 shadow-2xl rounded-2xl shadow-[#306843]/50">
-        <label className="m-5 text-2xl font-bold text-[#306843]">
+
+        <label className=" mt-10 text-3xl font-bold text-[#306843]">
           Formulaire d'Inscription
         </label>
-        <div className=" mx-auto p-6">
+      </div>
+      <div className=" w-3/5 border-black mb-10  bg-gray-100 flex flex-col items-center p-8 shadow-2xl rounded-2xl shadow-[#306843]/50">
+        <div className="w-full mx-auto p-6">
           {/* Progress Bar */}
           <div className="w-full bg-gray-200 rounded-full h-2 mb-6">
             <div
@@ -91,7 +98,7 @@ function Page() {
           </div>
 
           {/* Current Step Content */}
-          <div className="border w-full"> {renderStep()}</div>
+          <div className=" flex w-full">{renderStep()}</div>
 
           {/* Navigation buttons */}
 
@@ -117,6 +124,68 @@ function Page() {
           </div> */}
         </div>
       </div>
+
+      <section className="py-16 px-4   w-3/5 font-semibold">
+        <div className="container mx-auto    ">
+          <h2 className="  text-center  text-[#306843] text-4xl font-bold mb-12">
+            Conditions d'Admission
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-15">
+            <div className="space-y-6">
+              <h3 className="text-xl font-semibold text-primary">
+                Exigences Générales
+              </h3>
+              <ul className="space-y-3 text-muted-foreground">
+                <li className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <span>
+                    Diplôme de fin d'études secondaires (Baccalauréat ou
+                    équivalent)
+                  </span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <span>
+                    Relevés de notes officiels traduits en français ou arabe
+                  </span>
+                </li>
+
+                <li className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <span>Certificat de niveau de langue française ou arabe</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="space-y-6">
+              <h3 className="text-xl font-semibold text-primary">
+                Documents Complémentaires
+              </h3>
+              <ul className="space-y-3 text-muted-foreground">
+                <li className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <span>Lettre de motivation détaillée</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <span>Curriculum Vitae académique et professionnel</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <span>Lettres de recommandation (optionnel)</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="w-2 h-2 bg-primary rounded-full mt-2 flex-shrink-0"></div>
+                  <span>
+                    Portfolio ou travaux académiques (selon le domaine)
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

@@ -38,6 +38,7 @@ function PersonalInfos({ submitIncrementStep, step, decrementStep }) {
   const nextsubmit = (e) => {
     e.preventDefault();
     submitIncrementStep();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (

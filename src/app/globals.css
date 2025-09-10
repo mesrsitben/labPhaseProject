@@ -22,6 +22,39 @@
   }
 }
 
+@keyframes float2 {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-800px) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@keyframes float3 {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-800px) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@keyframes float4 {
+  0% {
+    transform: translateX(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-800px) rotate(720deg);
+    opacity: 0;
+  }
+}
+
 @keyframes slideUp {
   0% {
     transform: translateY(50px);
@@ -54,6 +87,17 @@
 
 .animate-slideUp {
   animation: slideUp 1s ease-out forwards;
+}
+
+.animate-float2 {
+  animation: float2 20s linear infinite;
+}
+.animate-float3 {
+  animation: float3 20s linear infinite;
+}
+
+.animate-float4 {
+  animation: float4 20s linear infinite;
 }
 
 @theme inline {

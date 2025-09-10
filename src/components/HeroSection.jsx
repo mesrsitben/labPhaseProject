@@ -37,6 +37,20 @@ function HeroSection() {
               <h1 className="text-white ">Étudiants etrangers</h1>
             </div>
           </div>
+          <li
+            className=" list-none absolute bg-[#ef5924] opacity-0 w-6 h-6 animate-float2"
+            style={{ left: "10%", bottom: 0, animationDelay: "0s" }}
+          ></li>
+
+          <li
+            className=" list-none absolute bg-[#ef5924] opacity-40 w-10 h-5 animate-float3"
+            style={{ left: "50%", bottom: 20, animationDelay: "0s" }}
+          ></li>
+
+          <li
+            className="list-none absolute bg-[#ef5924] opacity-50 w-10 h-10 animate-float2"
+            style={{ left: "80%", bottom: 0, animationDelay: "0s" }}
+          ></li>
         </div>
         <button
           className=" ml-10 flex  items-center mt-8 text-white text-lg   rounded-md px-4 py-2
