@@ -6,6 +6,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
 import React, { useState } from "react";
 import { GiDiploma } from "react-icons/gi";
 import { IoIosTimer } from "react-icons/io";
@@ -21,19 +22,19 @@ function OffresSection() {
         Formations Par Domaine d'études
       </h1>
       <p className="my-8 text-lg text-gray-800">
-        Découvrez nos programmes reconnus et les diplômes délivrés a travers les
+        Découvrez nos programmes reconnus et les diplômes délivrés à travers les
         principaux domaines de formation disponibles :
       </p>
 
       <div className="w-full max-w-6xl mx-auto">
         <Carousel>
-          <CarouselContent>
+          <CarouselContent className="p-1 transition-transform duration-200 ease-in-out">
             {domaines.map((domaine) => (
               <CarouselItem
                 key={domaine.id}
                 className="md:basis-1/3 lg:basis-1/3"
               >
-                <div className="bg-white p-5 rounded-2xl shadow-lg h-full">
+                <div className="bg-white p-5 m-1 rounded-2xl shadow-lg h-full">
                   <h1 className="line-clamp-1 text-lg font-bold text-[#ef5924]">
                     {domaine.ll_domaine}
                   </h1>
@@ -85,7 +86,7 @@ function OffresSection() {
                     bg-gradient-to-r from-[#27613a] via-[#2f7a4a] to-[#3d975d] 
                   hover:opacity-90 hover:scale-105 transition-all duration-300"
                   >
-                    Voir les details
+                    Voir les détails
                   </button>
                 </div>
               </CarouselItem>
@@ -93,8 +94,8 @@ function OffresSection() {
           </CarouselContent>
 
           {/* Controls */}
-          <CarouselPrevious className="bg-[#ef5924]/80 text-white hover:bg-[#ef5924] hover:text-white  " />
-          <CarouselNext className="bg-[#ef5924]/80 text-white hover:bg-[#ef5924] hover:text-white  " />
+          <CarouselPrevious className="bg-[#ef5924]/80 text-white hover:bg-[#ef5924]" />
+          <CarouselNext className="bg-[#ef5924]/80 text-white hover:bg-[#ef5924]" />
         </Carousel>
       </div>
     </section>

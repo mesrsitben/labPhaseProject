@@ -1,0 +1,416 @@
+[
+  {
+    "name": "University of Ahmed Draia",
+    "city": "Adrar",
+    "website": "https://www.univ-adrar.dz/en/",
+    "photo": null
+  },
+  {
+    "name": "Djilali Bounaama University of Khemis Miliana",
+    "city": "Aïn Defla",
+    "website": "http://www.univ-km.dz/",
+    "photo": null
+  },
+  {
+    "name": "Belhadj Bouchaib University Centre of Ain Témouchent",
+    "city": "Aïn Témouchent",
+    "website": "http://www.cuniv-aintemouchent.dz/",
+    "photo": null
+  },
+  {
+    "name": "Benyoucef Benkhedda University of Algiers",
+    "city": "Algiers",
+    "website": "http://www.univ-alger.dz",
+    "photo": null
+  },
+  {
+    "name": "University of Algiers Abou El Kacem Saadallah",
+    "city": "Algiers",
+    "website": "http://www.univ-alger2.dz/",
+    "photo": null
+  },
+  {
+    "name": "University of Algiers Brahim Soltane Chaibout",
+    "city": "Algiers",
+    "website": "http://www.univ-alger3.dz/",
+    "photo": null
+  },
+  {
+    "name": "University of Science and Technology Houari Boumediene (USTHB)",
+    "city": "Bab Ezzouar, Algiers",
+    "website": "https://www.usthb.dz/",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/31/USTHB_main_gate.jpg"
+  },
+  {
+    "name": "University of Continuing Education (UFC)",
+    "city": "Algiers",
+    "website": "https://ufc.dz",
+    "photo": null
+  },
+  {
+    "name": "Higher School of Social Security",
+    "city": "Algiers",
+    "website": "https://esss.dz",
+    "photo": null
+  },
+  {
+    "name": "National School of Administration (ENA)",
+    "city": "Algiers",
+    "website": "http://www.ena.dz",
+    "photo": null
+  },
+  {
+    "name": "National Higher School of Artificial Intelligence (ENSIA)",
+    "city": "Algiers",
+    "website": "https://www.ensia.edu.dz/",
+    "photo": null
+  },
+  {
+    "name": "National Higher School of Mathematics (NHSM)",
+    "city": "Algiers",
+    "website": "http://nhsm.edu.dz",
+    "photo": null
+  },
+  {
+    "name": "National Polytechnic School",
+    "city": "Algiers",
+    "website": "https://www.enp.edu.dz/en/",
+    "photo": null
+  },
+  {
+    "name": "National Veterinary School (ENV)",
+    "city": "Algiers",
+    "website": "https://www.ensv.dz/",
+    "photo": null
+  },
+  {
+    "name": "National Higher School of Agronomy (ENSA)",
+    "city": "Algiers",
+    "website": "https://www.ensa.dz/en/",
+    "photo": null
+  },
+  {
+    "name": "National School of Computer Science (ESI)",
+    "city": "Algiers",
+    "website": "https://www.esi.dz/",
+    "photo": null
+  },
+  {
+    "name": "Higher School of Kouba",
+    "city": "Algiers",
+    "website": "https://www.ens-kouba.dz/english/",
+    "photo": null
+  },
+  {
+    "name": "National Higher School of Bouzaréah (ENSB)",
+    "city": "Algiers",
+    "website": "https://ensb.dz/?lang=en",
+    "photo": null
+  },
+  {
+    "name": "National School of Marine and Coastal Sciences (ENSSMAL)",
+    "city": "Algiers",
+    "website": "https://www.enssmal.edu.dz/en/home/",
+    "photo": null
+  },
+  {
+    "name": "National School of Journalism and Information Sciences (ENSJSI)",
+    "city": "Algiers",
+    "website": "https://ensjsi.dz/en",
+    "photo": null
+  },
+  {
+    "name": "National School of Public Works (ENTP)",
+    "city": "Algiers",
+    "website": "http://www.entp.edu.dz/",
+    "photo": null
+  },
+  {
+    "name": "National School of Political Science (ENSSP)",
+    "city": "Algiers",
+    "website": "https://enssp.dz/en",
+    "photo": null
+  },
+  {
+    "name": "National School of Technology (ENST)",
+    "city": "Algiers",
+    "website": "https://enst.dz/",
+    "photo": null
+  },
+  {
+    "name": "Badji Mokhtar Annaba University",
+    "city": "Annaba",
+    "website": "http://www.univ-annaba.dz",
+    "photo": null
+  },
+  {
+    "name": "Higher School of Industrial Technologies (Annaba)",
+    "city": "Annaba",
+    "website": null,
+    "photo": null
+  },
+  {
+    "name": "National School of Mines and Metallurgy (ENSMM Annaba)",
+    "city": "Annaba",
+    "website": "https://ensmm-annaba.dz/en/",
+    "photo": null
+  },
+  {
+    "name": "Université Colonel Hadj Lakhdar (Batna 1)",
+    "city": "Batna",
+    "website": "http://www.univ-batna.dz/",
+    "photo": null
+  },
+  {
+    "name": "Mostefa Ben Boulaid University (Batna 2)",
+    "city": "Batna",
+    "website": "http://en.univ-batna2.dz/",
+    "photo": null
+  },
+  {
+    "name": "University Center of Barika",
+    "city": "Batna",
+    "website": "http://centre-barika.univ-batna.dz/index.php",
+    "photo": null
+  },
+  {
+    "name": "University of Tahri Mohammed Béchar",
+    "city": "Béchar",
+    "website": "http://www.univ-bechar.dz/",
+    "photo": null
+  },
+  {
+    "name": "Higher Normal School of Béchar",
+    "city": "Béchar",
+    "website": "https://www.ens-bechar.dz/",
+    "photo": null
+  },
+  {
+    "name": "University Abderrahmane Mira of Béjaïa",
+    "city": "Béjaïa",
+    "website": "http://www.univ-bejaia.dz/en/",
+    "photo": null
+  },
+  {
+    "name": "Higher School of Computer Science and Technology (Bejaia)",
+    "city": "Béjaïa",
+    "website": "https://estin.dz/",
+    "photo": null
+  },
+  {
+    "name": "University of Mohamed Khider Biskra",
+    "city": "Biskra",
+    "website": "http://www.univ-biskra.dz/index.php/en/",
+    "photo": null
+  },
+  {
+    "name": "Saad Dahlab University of Blida (Blida 1)",
+    "city": "Blida",
+    "website": "http://www.univ-blida.dz",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Photo_USDB.jpg"
+  },
+  {
+    "name": "Ali Lounici University of Blida (Blida 2)",
+    "city": "Blida",
+    "website": "http://univ-blida2.dz",
+    "photo": null
+  },
+  {
+    "name": "National Superior School of Hydraulics (ENSH)",
+    "city": "Blida",
+    "website": "https://www.ensh.dz/en/home/",
+    "photo": null
+  },
+  {
+    "name": "University of Bordj Bou Arréridj",
+    "city": "Bordj Bou Arréridj",
+    "website": "http://www.univ-bba.dz",
+    "photo": null
+  },
+  {
+    "name": "Akli Mohand Oulhadj University of Bouïra",
+    "city": "Bouïra",
+    "website": "http://www.univ-bouira.dz/fr/",
+    "photo": null
+  },
+  {
+    "name": "M'hamed Bougara University of Boumerdès",
+    "city": "Boumerdès",
+    "website": "https://www.univ-boumerdes.dz",
+    "photo": null
+  },
+  {
+    "name": "Hassiba Benbouali University of Chlef",
+    "city": "Chlef",
+    "website": "https://www.univ-chlef.dz/uc/",
+    "photo": null
+  },
+  {
+    "name": "Mentouri University Constantine 1",
+    "city": "Constantine",
+    "website": "http://www.umc.edu.dz/index.php/en",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Logo_of_the_University_of_Constantine_1.png"
+  },
+  {
+    "name": "Abdelhamid Mehri University Constantine 2",
+    "city": "Constantine",
+    "website": "http://www.univ-constantine2.dz",
+    "photo": null
+  },
+  {
+    "name": "Salah Boubnider University Constantine 3",
+    "city": "Constantine",
+    "website": "http://www.univ-constantine3.dz/",
+    "photo": null
+  },
+  {
+    "name": "Emir Abdelkader University of Islamic Science",
+    "city": "Constantine",
+    "website": "http://www.univ-emir.dz/",
+    "photo": null
+  },
+  {
+    "name": "National Polytechnic School of Constantine (ENPC)",
+    "city": "Constantine",
+    "website": "https://enp-constantine.dz/en/",
+    "photo": null
+  },
+  {
+    "name": "National School of Biotechnology (ENSB)",
+    "city": "Constantine",
+    "website": "https://www.ensbiotech.edu.dz/fr/",
+    "photo": null
+  },
+  {
+    "name": "Ziane Achour University of Djelfa",
+    "city": "Djelfa",
+    "website": "http://www.univ-djelfa.dz/en/",
+    "photo": null
+  },
+  {
+    "name": "University Center of Nour Bachir El Bayadh",
+    "city": "El Bayadh",
+    "website": "http://www.cu-elbayadh.dz/en/",
+    "photo": null
+  },
+  {
+    "name": "University of El Oued (El Hamma Lakhdar Oued)",
+    "city": "El Oued",
+    "website": "https://www.univ-eloued.dz/en/",
+    "photo": null
+  },
+  {
+    "name": "University of Chadli Bendjedid El Taref",
+    "city": "El Taref",
+    "website": "http://univ-eltarf.dz",
+    "photo": null
+  },
+  {
+    "name": "University of Ghardaïa",
+    "city": "Ghardaïa",
+    "website": "https://www.univ-ghardaia.dz/",
+    "photo": null
+  },
+  {
+    "name": "University of Guelma",
+    "city": "Guelma",
+    "website": "http://www.univ-guelma.dz",
+    "photo": null
+  },
+  {
+    "name": "University Center of Illizi",
+    "city": "Illizi",
+    "website": "http://www.cuillizi.dz",
+    "photo": null
+  },
+  {
+    "name": "University of Jijel",
+    "city": "Jijel",
+    "website": "http://www.univ-jijel.dz/index.php?lang=en",
+    "photo": null
+  },
+  {
+    "name": "University of Khenchela",
+    "city": "Khenchela",
+    "website": "http://www.univ-khenchela.dz/",
+    "photo": null
+  },
+  {
+    "name": "University of Laghouat",
+    "city": "Laghouat",
+    "website": "http://www.lagh-univ.dz/accueilf/",
+    "photo": null
+  },
+  {
+    "name": "University Center of Aflou",
+    "city": "Laghouat province",
+    "website": "https://www.cu-aflou.dz/index_fr.php",
+    "photo": null
+  },
+  {
+    "name": "Higher Normal School of Laghouat",
+    "city": "Laghouat",
+    "website": "https://www.ens-lagh.dz/",
+    "photo": null
+  },
+  {
+    "name": "University of Mascara",
+    "city": "Mascara",
+    "website": "http://www.univ-mascara.dz/index.php/en/",
+    "photo": null
+  },
+  {
+    "name": "University of Medea",
+    "city": "Medea",
+    "website": "http://www.univ-medea.dz/en",
+    "photo": null
+  },
+  {
+    "name": "Abdelhafid Boussouf University of Mila",
+    "city": "Mila",
+    "website": "http://www.centre-univ-mila.dz/fr/index.php",
+    "photo": null
+  },
+  {
+    "name": "University of Mostaganem",
+    "city": "Mostaganem",
+    "website": "https://www.univ-mosta.dz/en/",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Mostaganem_University_building.jpg"
+  },
+  {
+    "name": "University of M'Sila",
+    "city": "M'Sila",
+    "website": "https://fr.wikipedia.org/wiki/Universit%C3%A9_de_M%27Sila",
+    "photo": null
+  },
+  {
+    "name": "University Center of Naama",
+    "city": "Naama",
+    "website": "http://www.cuniv-naama.dz/index.php/fr/",
+    "photo": null
+  },
+  {
+    "name": "University of Oran 1 Ahmed Ben Bella",
+    "city": "Oran",
+    "website": "https://www.univ-oran1.dz/",
+    "photo": null
+  },
+  {
+    "name": "University of Oran 2 Mohamed Ben Ahmed",
+    "city": "Oran",
+    "website": "http://www.univ-oran2.dz/",
+    "photo": null
+  },
+  {
+    "name": "University of Science and Technology Mohamed Boudiaf (USTO)",
+    "city": "Oran",
+    "website": "https://www.univ-usto.dz/",
+    "photo": null
+  },
+  {
+    "name": "Higher National School of Telecommunications (ENSTTIC?)",
+    "city": "Oran",
+    "website": "https://www.ensttic.dz/",
+    "photo": null
+  }
+]

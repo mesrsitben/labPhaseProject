@@ -6,7 +6,8 @@ import { PiStudentBold } from "react-icons/pi";
 import { FaRegUser } from "react-icons/fa";
 import { FaListUl } from "react-icons/fa";
 import { motion } from "framer-motion";
-
+import { userStore } from "@/store/userStore";
+import { useRouter } from "next/navigation";
 import Link from "next/link";
 
 function Header() {
@@ -18,6 +19,7 @@ function Header() {
     { label: "Contact", href: "/contact" },
   ];
   const [hideTop, setHideTop] = useState(false);
+  const { userData, setField, resetUser } = userStore();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -31,6 +33,11 @@ function Header() {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const handleClear = () => {
+    resetUser(); // reset Zustand state
+    localStorage.removeItem("form-storage"); // remove from localStorage
+  };
 
   return (
     <header className=" fixed top-0 left-0 z-50 right-0 w-full  border-b  border-gray-300">
@@ -111,6 +118,7 @@ function Header() {
             ))}
             <Link
               href="/login"
+              onClick={handleClear}
               className=" w-full sm:flex-1 flex items-center justify-center h-15 xl:hidden   text-base lg:text-lg  p-1 font-bold text-gray-700  hover:text-[#245e38] 
              relative   cursor-pointer 
    after:content-[''] after:absolute after:left-0 after:-bottom-0 
@@ -118,7 +126,9 @@ function Header() {
    after:transition-all after:duration-500 hover:after:w-full"
             >
               <FaRegUser className="mx-2" />
-              <span className="text-xs lg:text-sm font-bold">Mon Compte</span>
+              <span className="text-xs lg:text-sm font-bold">
+                {userData.name}
+              </span>
             </Link>
           </div>
           <div className=" hidden xl:block flex-1 w-56   flex flex-col h-full ">
@@ -128,7 +138,7 @@ function Header() {
             >
               <FaRegUser className="mx-2" />
               <span className="text-xs lg:text-sm font-bold  bg-gradient-to-r from-white to-gray-200 bg-clip-text text-transparent hover:text-[#ef5924]">
-                Mon Compte
+                {userData.name}
               </span>
             </Link>
             <Link

@@ -71,7 +71,7 @@ function Page() {
           Formulaire d'Inscription
         </label>
       </div>
-      <div className=" w-3/5 border-black mb-10  bg-gray-100 flex flex-col items-center p-8 shadow-2xl rounded-2xl shadow-[#306843]/50">
+      <div className=" w-4/5 border-black mb-10  bg-gray-100 flex flex-col items-center p-8 shadow-2xl rounded-2xl shadow-[#306843]/50">
         <div className="w-full mx-auto p-6">
           {/* Progress Bar */}
           <div className="w-full bg-gray-200 rounded-full h-2 mb-6">

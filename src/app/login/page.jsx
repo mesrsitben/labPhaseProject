@@ -1,12 +1,27 @@
+"use client";
 import React from "react";
 import { RiLockPasswordFill } from "react-icons/ri";
 import { FaUser } from "react-icons/fa";
 import Link from "next/link";
-import Inscriptionstepper from "../Inscriptionstepper/page";
+import { userStore } from "@/store/userStore";
+import { useRouter } from "next/navigation";
 
 function page() {
+  const { userData, setField, resetUser } = userStore();
+  const router = useRouter();
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    router.push("/");
+  };
+  const handlereset = (e) => {
+    resetUser();
+    router.push("/resetPassword");
+  };
   return (
-    <form className="bg-gray-100 grid grid-cols-1 justify-items-center w-full h-full  ">
+    <form
+      onSubmit={handleSubmit}
+      className="bg-gray-100 grid grid-cols-1 justify-items-center w-full h-screen  "
+    >
       <div className="flex flex-col justify-center items-center mt-6 ">
         <img src="/logo1.png" className=" h-15 w-30  p-2" />
         <h6 className="text-gray-700 text-sm">
@@ -27,7 +42,8 @@ function page() {
           <FaUser className="absolute left-3 top-3 h-4 w-4 text-muted-foreground text-gray-600" />
 
           <input
-            type="email"
+            type="text"
+            onChange={(e) => setField("name", e.target.value)}
             placeholder="Entrez votre nom d'utilisateur"
             className="placeholder-gray-400 placeholder-opacity-70  text-sm 
           w-full mb-4 px-10 h-10 border border-gray-300  bg-gray-100 rounded-md focus:outline-none focus:ring-2 focus:ring-[#3d975d]"
@@ -42,24 +58,32 @@ function page() {
 
           <input
             type="password"
+            onChange={(e) => setField("password", e.target.value)}
             placeholder="Entrez votre Mot de passe"
             className="placeholder-gray-400 placeholder-opacity-70  text-sm placeholder-
           w-full mb-4 px-10  p-3 h-10 border border-gray-300  bg-gray-100 rounded-md focus:outline-none focus:ring-2 focus:ring-[#3d975d]"
           />
         </div>
-        <button className=" w-full h-10 rounded-md  my-5 bg-gradient-to-r from-[#306843] to-[#5acf91] ">
+        <button
+          type="submit"
+          className="hover:cursor-pointer w-full h-10 rounded-md  my-5 bg-gradient-to-r from-[#306843] to-[#5acf91] "
+        >
           Se connecter
         </button>
         <div className="grid grid-cols-1 place-items-center">
-          <Link href="/resetPassword" className="text-sm text-gray-700">
+          <Link href="/" className="text-sm text-gray-700">
             Mot de passe oublié ?
           </Link>
         </div>
 
-        <Link href="/resetPassword" className="text-sm text-gray-700 mt-7">
+        <button
+          onClick={handlereset}
+          type="button"
+          className=" hover:cursor-pointer text-sm text-gray-700 mt-7"
+        >
           Vous n’avez pas de compte ?
           <span className="text-[#306843] font-bold">Inscrivez-vous</span>
-        </Link>
+        </button>
       </div>
 
       <p className=" text-gray-700 text-sm">

@@ -6,15 +6,13 @@ import { GrFormPreviousLink } from "react-icons/gr";
 import { GrFormNextLink } from "react-icons/gr";
 import Inscriptionstepper from "@/app/Inscriptionstepper/page";
 
+import { useRouter } from "next/navigation";
+import { registerStore } from "@/store/registerStore";
+
 function PersonalInfos({ submitIncrementStep, step, decrementStep }) {
-  const [name, setName] = useState("");
-  const [famillyName, setFamillyName] = useState("");
-  const [birthday, setBirthday] = useState("");
+  const { step1Data, setField, resetForm } = registerStore();
+  const router = useRouter();
   const [countries, setCountries] = useState([]);
-  const [country, setCountry] = useState("");
-  const [email, setEmail] = useState("");
-  const [phone, setPhone] = useState("");
-  const [passport, setpassport] = useState("");
 
   useEffect(() => {
     const fetchCountries = async () => {
@@ -53,8 +51,8 @@ function PersonalInfos({ submitIncrementStep, step, decrementStep }) {
           </label>
           <input
             type="text"
-            value={famillyName} // controlled by state
-            onChange={(e) => setFamillyName(e.target.value)} // update state
+            value={step1Data.nom} // controlled by state
+            onChange={(e) => setField("nom", e.target.value)}
             required
             placeholder="votre nom de famille"
             className=" shadow-sm placeholder-gray-400 placeholder-opacity-70  text-sm  my-2
@@ -65,8 +63,8 @@ function PersonalInfos({ submitIncrementStep, step, decrementStep }) {
           </label>
           <input
             type="text"
-            value={name} // controlled by state
-            onChange={(e) => setName(e.target.value)} // update state
+            value={step1Data.prenom} // controlled by state
+            onChange={(e) => setField("prenom", e.target.value)}
             required
             placeholder="votre prénom"
             className="shadow-sm placeholder-gray-400 placeholder-opacity-70  text-sm  my-2
@@ -82,9 +80,9 @@ function PersonalInfos({ submitIncrementStep, step, decrementStep }) {
             id="birthday"
             name="birthday"
             max={todayy}
+            value={step1Data.datenaisance} // controlled by state
+            onChange={(e) => setField("datenaisance", e.target.value)}
             placeholder="JJ/MM/AA"
-            value={birthday}
-            onChange={(e) => setBirthday(e.target.value)}
             className="shadow-sm placeholder-gray-400 placeholder-opacity-70
                       text-sm  my-2 w-full mb-4 px-4 h-8 border border-gray-300 
                        bg-white rounded-md focus:outline-none focus:ring-2 focus:ring-[#3d975d]"
@@ -95,8 +93,8 @@ function PersonalInfos({ submitIncrementStep, step, decrementStep }) {
 
           <select
             required
-            value={country}
-            onChange={(e) => setCountry(e.target.value)}
+            value={step1Data.nationalite} // controlled by state
+            onChange={(e) => setField("nationalite", e.target.value)}
             className=" text-sm  my-2
                     w-full mb-4 px-4 h-8 border border-gray-300 text-gray-800 bg-white
                      rounded-md  shadow-sm focus:outline-none focus:ring-2 focus:ring-[#3d975d]
@@ -124,11 +122,9 @@ function PersonalInfos({ submitIncrementStep, step, decrementStep }) {
           <input
             type="email"
             required
-            value={email}
             placeholder="example@email.com"
-            onChange={(e) => {
-              setEmail(e.target.value);
-            }}
+            value={step1Data.email} // controlled by state
+            onChange={(e) => setField("email", e.target.value)}
             className="placeholder-gray-400 placeholder-opacity-70  text-sm  my-2
                     w-full mb-4 px-4 h-8 border border-gray-300  bg-white rounded-md focus:outline-none focus:ring-2 focus:ring-[#3d975d]"
           />
@@ -140,8 +136,8 @@ function PersonalInfos({ submitIncrementStep, step, decrementStep }) {
             required
             placeholder="+213 555 123 456"
             pattern="^\+?[0-9\s-]{8,15}$"
-            value={phone} // controlled by state
-            onChange={(e) => setPhone(e.target.value)} // update state
+            value={step1Data.telephone} // controlled by state
+            onChange={(e) => setField("telephone", e.target.value)}
             className="placeholder-gray-400 placeholder-opacity-70  text-sm  my-2
                     w-full mb-4 px-4 h-8 border border-gray-300  bg-white rounded-md focus:outline-none focus:ring-2 focus:ring-[#3d975d]"
           />
@@ -149,13 +145,13 @@ function PersonalInfos({ submitIncrementStep, step, decrementStep }) {
             Numéro de passeport
           </label>
           <input
+            value={step1Data.numeropassport} // controlled by state
+            onChange={(e) => setField("numeropassport", e.target.value)}
             type="text"
             required
             placeholder="Numéro de passeport"
             pattern="^[A-Za-z0-9]{6,12}$"
             title="le numero de passeport doit contenir entre 6–12 characteres"
-            value={passport} // controlled by state
-            onChange={(e) => setpassport(e.target.value)} // update state
             className="placeholder-gray-400 placeholder-opacity-70  text-sm  my-2
                     w-full mb-4 px-4 h-8 border border-gray-300  bg-white rounded-md focus:outline-none focus:ring-2 focus:ring-[#3d975d]"
           />
@@ -165,13 +161,13 @@ function PersonalInfos({ submitIncrementStep, step, decrementStep }) {
         <button
           disabled={step === 1}
           type="button"
-          className="  flex justify-center items-center gap-2 px-4 py-2 rounded-lg bg-[#306843] hover:bg-[#306843]/50 text-white transition disabled:opacity-50"
+          className=" hover:cursor-pointer flex justify-center items-center gap-2 px-4 py-2 rounded-lg bg-[#306843] hover:bg-[#306843]/50 text-white transition disabled:opacity-50"
         >
           <GrFormPreviousLink />
           Précédent
         </button>
 
-        <button className="  flex justify-center items-center gap-2 px-4 py-2 rounded-lg bg-[#306843] hover:bg-[#306843]/50 text-white transition disabled:opacity-50">
+        <button className="hover:cursor-pointer  flex justify-center items-center gap-2 px-4 py-2 rounded-lg bg-[#306843] hover:bg-[#306843]/50 text-white transition disabled:opacity-50">
           Suivant
           <GrFormNextLink />
         </button>

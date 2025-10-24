@@ -1,15 +1,22 @@
+
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 
-export const useUserStore = create(
+export const userStore = create(
     persist(
         (set) => ({
-            user: null,
-            setUser: (data) => set((state) => ({ user: { ...state.user, ...data } })),
-            logout: () => set({ user: null }),
+            userData:
+            {
+                name: "s'authentifier",
+                email: "",
+                password: ""
+            },
+            setField: (field, value) =>
+                set((state) => ({
+                    userData: { ...state.userData, [field]: value },
+                })),
+            resetUser: () => set({ userData: { name: "", email: "", password: "" } }),
         }),
-        {
-            name: "user-storage", // key in localStorage
-        }
+        { name: "form-storage" } // key in localStorage
     )
 );
